@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Seerin 👋
 
-<!--
-**seerin-m/seerin-m** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 CSE Graduate
 
-Here are some ideas to get you started:
+🤖 AI/ML Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Building with Generative AI, LLMs, RAG & AI Agents
+
+💻 Exploring Open Source and Real-time AI Applications
+
+## Tech Stack
+- Python
+- Machine Learning
+- Deep Learning
+- Generative AI
+- LangChain
+- Git & GitHub
+
+## Current Focus
+- AI Agents
+- LLM Applications
+- RAG Systems
+- Open Source AI Projects
+
+## Connect
+- GitHub: github.com/seerin-m
